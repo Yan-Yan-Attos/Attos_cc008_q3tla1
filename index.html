@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Personal Information Form</title>
+</head>
+<body>
+  <h1>Personal Information</h1>
+  <form>
+    <label for="firstName">First Name:</label>
+    <input type="text" id="firstName" name="firstName" maxlength="64" required><br><br>
+    <label for="middleName">Middle Name:</label>
+    <input type="text" id="middleName" name="middleName" maxlength="64"><br><br>
+    <label for="lastName">Last Name:</label>
+    <input type="text" id="lastName" name="lastName" maxlength="64" required><br><br>
+    <label for="photo">Photo:</label>
+    <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required><br><br>
+    <label for="birthLocation">Birth Location:</label>
+    <input type="text" id="birthLocation" name="birthLocation" maxlength="64" required><br><br>
+    <label>Sex/Gender:</label>
+    <input type="radio" id="male" name="gender" value="Male" required> Male
+    <input type="radio" id="female" name="gender" value="Female"> Female
+    <br><br>
+    <label for="civilStatus">Civil Status:</label>
+    <select id="civilStatus" name="civilStatus" required>
+      <option value="">--Select--</option>
+      <option value="Single">Single</option>
+      <option value="Married">Married</option>
+      <option value="Divorced">Divorced</option>
+    </select>
+    <br><br>
+    <label for="nationality">Nationality:</label>
+    <input type="text" id="nationality" name="nationality" maxlength="64" required><br><br>
+    <label for="religion">Religion:</label>
+    <input type="text" id="religion" name="religion" maxlength="64"><br><br>
+    <label for="contactNumber">Contact Number:</label>
+    <input type="number" id="contactNumber" name="contactNumber" maxlength="20"><br><br>
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email"><br><br>
+    <label for="homeAddress">Home Address:</label><br>
+    <textarea id="homeAddress" name="homeAddress" rows="3" cols="40"></textarea>
+    <br><br>
+    <h3>Emergency Contact</h3>
+    <label for="emergencyName">Name:</label>
+    <input type="text" id="emergencyName" name="emergencyName" maxlength="64"><br><br>
+    <label for="emergencyRelationship">Relationship:</label>
+    <input type="text" id="emergencyRelationship" name="emergencyRelationship" maxlength="64"><br><br>
+    <label for="emergencyContact">Contact Number:</label>
+    <input type="number" id="emergencyContact" name="emergencyContact" maxlength="20"><br><br>
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" maxlength="64" required><br><br>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" maxlength="64" required><br><br>
+    <label for="confirmPassword">Confirm Password:</label>
+    <input type="password" id="confirmPassword" name="confirmPassword" maxlength="64" required><br><br>
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
